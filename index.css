@@ -1,0 +1,698 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Header{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    /* justify-content: space-around; */
+    /* position: fixed; */
+    /* top: 0; */
+    /* z-index: 1; */
+
+}
+.ham{
+    display: none;
+}
+.First{
+    display: flex;
+    /* gap: 250px; */
+    justify-content: space-around;
+    margin-top: 30px;
+    align-items: center;
+    /* margin-left: 70px; */
+    background-color: white;
+    position: fixed;
+    width: 100%;
+    margin-top: 0;
+    z-index: 1;
+}
+.ham{
+
+
+}
+.logo{
+    width: 70px;
+}
+.Header p{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:14px ;
+    font-weight:600 ;
+    line-height: 14px;
+    color: #081F89;
+
+}
+.firstpage{
+    background: linear-gradient(180deg, rgba(14, 6, 102, 0.82) 91%, #292466 100%, #29c4a9 100%), url(../imgi_43_freepik__a-black-woman-30-years-old-with-glasses-and-dark-h__84444-e1743265489830.jpg);
+    background-size: 100% 100%;
+    /* background-position: center top; */
+    background-repeat: stretch;
+    width: 100%;
+    height: 70vh;
+    background-size: cover;
+    /* margin-left: 200px; */
+    /* object-fit: contain; */
+    /* background-position: center;   */
+    text-wrap: wrap;
+    position: relative;
+    top: 70px;
+
+}
+.Advance{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:45px ;
+    font-weight:600 ;
+    line-height: 58.5px;  
+    color: #ffffff;
+    width: 80%;
+    margin-left: 120px;
+    padding-top: 30px;
+    text-wrap: wrap;
+
+}
+.firstpage p{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:15px ;
+    font-weight:500 ;
+    line-height: 23.8px;
+    color: #ffffff;
+    width: 70%;
+    margin-left: 120px;
+    padding-top: 20px;
+    text-wrap: wrap;
+}
+.Apply{
+    padding: 20px 30px;
+    background-color: #ef7028;
+    border-radius: 7px;
+    margin-left: 120px;
+    margin-top: 30px;
+}
+.list{
+     font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:40px ;
+    font-weight:600 ;
+    line-height: 40px;
+    color: #262165;
+    text-align: center;
+    margin:  100px auto ;
+    
+
+}
+.Digital h4{
+     font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:18px ;
+    font-weight:700 ;
+    line-height:18px;
+    color: #00075B;
+    padding-bottom: 10px;
+}
+.Digital p{
+     font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:14px ;
+    font-weight:300 ;
+    line-height:23.8px;
+    color: #666666;;
+}
+.Digital{
+    border: none;
+    width: 28%;
+    padding: 20px;
+    box-shadow:  2px 2px 10px rgba(0, 0, 0, 0.205);
+    margin-left: 20px;
+    height: 60vh;
+}
+.courses{
+    /* margin:  auto 60px; */
+    background-color: #fff;  
+    /* display: block; */
+    /* margin-left: 70px; */
+    width: 84%;
+    margin: auto;
+    /* padding:100px 200px; */
+
+}
+
+.Pic{
+    padding-right: 20px;
+    padding-bottom: 25px;
+    width: 100%;
+}
+.firstline{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    
+
+}
+.WEB{
+    border: none;
+    width: 28%;
+    padding: 20px;
+    box-shadow:  2px 2px 10px rgba(0, 0, 0, 0.205);
+    margin-left: 20px;
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* flex-wrap: wrap; */
+    height: 60vh;
+}
+.WEB p{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:14px ;
+    font-weight:300 ;
+    line-height:23.8px;
+    color: #666666;
+
+}
+.WEB h4{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:18px ;
+    font-weight:700 ;
+    line-height:18px;
+    color: #00075B;
+    padding-bottom: 10px; 
+
+}
+.secondline{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 70px;
+}
+.CAD{
+    border: none;
+    width: 28%;
+    padding: 20px;
+   box-shadow:  2px 2px 10px rgba(0, 0, 0, 0.205);
+    margin-left: 20px;
+    height: 60vh;
+
+}
+.CAD p{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:14px ;
+    font-weight:300 ;
+    line-height:23.8px;
+    color: #666666;
+}
+.CAD h4{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:18px ;
+    font-weight:700 ;
+    line-height:18px;
+    color: #00075B;
+    padding-bottom: 10px; 
+}
+.thirdline{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 70px;
+}
+.fourthline{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 70px;
+}
+.fifthline{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 70px;
+}
+.Sixthline{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 70px;
+    
+}
+.Lastline{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 70px;
+}
+.coming{
+    border: none;
+    width: 28%;
+    padding: 20px;
+    box-shadow:  2px 2px 10px rgba(0, 0, 0, 0.205);
+    margin-left: 20px;
+    height: 60vh;
+}
+.coming p{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:25px ;
+    font-weight:800 ;
+    line-height:25px;
+    color: #00075B;
+
+}
+.coming h4{
+     font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:18px ;
+    font-weight:700 ;
+    line-height:23.4px;
+    color: #333333;
+
+}
+.Marketing h4{
+     font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:18px ;
+    font-weight:700 ;
+    line-height:18px;
+    color: #00075B;
+    padding-bottom: 10px;
+    
+}
+.Marketing p{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:14px ;
+    font-weight:300 ;
+    line-height:23.8px;
+    color: #666666;
+}
+.Marketing{
+    border: none;
+    width: 28%;
+    padding: 20px;
+    box-shadow:  2px 2px 10px rgba(0, 0, 0, 0.205);
+    margin-left: 20px;
+    height: 60vh;
+
+}
+.Data{
+    border: none;
+    width: 28%;
+    padding: 20px;
+    box-shadow:  2px 2px 10px rgba(0, 0, 0, 0.205);
+    margin-left: 20px;
+    height: 60vh;
+
+}
+.Data p{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:14px ;
+    font-weight:300 ;
+    line-height:23.8px;
+    color: #666666;
+
+}
+.Data h4{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:18px ;
+    font-weight:700 ;
+    line-height:18px;
+    color: #00075B;
+    padding-bottom: 10px;
+}
+.Network{
+    border: none;
+    width: 28%;
+    padding: 20px;
+    box-shadow:  2px 2px 10px rgba(0, 0, 0, 0.205);
+    margin-left: 20px;
+
+}
+.Network p{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:14px ;
+    font-weight:300 ;
+    line-height:23.8px;
+    color: #666666;
+
+}
+.Network h4{
+     font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:18px ;
+    font-weight:700 ;
+    line-height:18px;
+    color: #00075B;
+    padding-bottom: 10px;
+}
+.Now{
+    padding: 20px 30px;
+    background-color: #000059;
+    border-radius: 7px;
+    margin-left: 120px;
+    margin-top: 30px;
+    color: white;
+    margin: 8% 40%;  
+}
+.why{
+    font-family:Archivo, Helvetica, Arial, Lucida, sans-serif ;
+    font-size: 16px;
+    font-weight:700 ;
+    font-style: normal;
+    line-height:28.8px ;
+    color: #333333;
+    letter-spacing: 5px;
+    width: 90%;
+    margin: 0% 5%;
+}
+.Advantage{
+    font-family:Archivo, Helvetica, Arial, Lucida, sans-serif ;
+    font-size: 50px;
+    font-weight:700 ;
+    font-style: normal;
+    line-height:60px ;
+    color: #333333;
+    width: 90%;
+    margin: 0% 5%;
+}
+.Advan p{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size:14px ;
+    font-weight:300 ;
+    line-height:23.8px;
+    color: #666666;
+}
+.Advan h6{
+    font-family:Archivo, Helvetica, Arial, Lucida, sans-serif ;
+    font-size: 20px;
+    font-weight:700 ;
+    font-style: normal;
+    line-height:24px ;
+    color: #333333;
+}
+.Firstrow div{
+    width: 25%;
+}
+.secondrow div{
+    width: 25%;
+}
+
+.Firstrow{
+    display: flex;
+    gap: 50px;
+    /* align-items: center; */
+    margin-top: 20px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+.secondrow{
+    display: flex;
+    gap: 50px;
+    /* align-items: center; */
+    flex-wrap: wrap;
+
+}
+.Advan{
+    width: 90%;
+    margin: 0% 5%;
+}
+.icons{
+    width: 30%;
+    display: flex;
+    gap: 15px;
+    color: #767776;
+}
+.footer{
+    margin-top: 70px;
+    width: 80%;
+    margin: 10% 10%;
+}
+ .footer a{
+    color: #2ea6f3;
+    display: block;
+    text-decoration: none;
+    /* width: 90%; */
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+.All{
+    display: flex;
+    gap: 50px;
+}
+.A1{
+    width: 15%;
+}
+.A2{
+    width: 15%;
+}
+.A3{
+    width: 15%;
+}
+.A4{
+    width: 15%;
+}
+.A5{
+    width: 15%;
+}
+.footer h3{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-size: 19px;
+    font-style: normal;
+    font-weight:600 ;
+    line-height:22.8px ;
+    color:#00208A;
+}
+.footer h4{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-size: 15px;
+    font-style: normal;
+    font-weight:600 ;
+    line-height:19.5px ;
+    color:#333333;
+    margin-top: 20px;
+    margin-bottom: 10px;
+
+}
+.footer p{
+     font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight:600 ;
+    line-height:22.4px ;
+    color:#666666;
+    margin-top: 20px;
+
+}
+.footer h6{
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight:700 ;
+    line-height:23.8px ;
+    color:black;
+}
+.downpart{
+    background-color: #050044;
+    padding: 20px;
+    color: white;
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+
+
+
+@media(max-width:896px){
+.Header{
+display: none;
+}
+.logo{
+    display: block;
+    position: relative;
+    left: -20px;
+}
+.ham{
+    display: block;
+    position: relative;
+    top: 12px;
+    left: 0px;
+    font-size: 40px;
+}
+
+.firstline{
+    flex-wrap: wrap;
+    flex-direction: column;
+    width: 100%;
+}
+.secondline{
+    flex-wrap: wrap;
+    flex-direction: column;
+    width: 100%;
+}
+
+.Digital{
+    width: 100%;
+    height: 75vh;
+}
+.WEB{
+    width: 100%;
+    height: 75vh;
+}
+.CAD{
+    width: 100%;
+    height: 75vh;
+}
+.logo{
+    display: block;
+}
+.CAD{
+    width: 100%;
+    height: 75vh;
+}
+.coming{
+    width: 100%;
+    height: 75vh;
+
+}
+.Advance{
+    font-size: 15px;
+    line-height: 20px;
+}
+.firstpage p{
+  font-size: 12px;  
+}
+.Network{
+    width: 100%;
+    height: 75vh;
+}
+.Data{
+    width: 100%;
+    height: 75vh;
+}
+.Marketing{
+    width: 100%;
+    height: 75vh;
+}
+.Firstrow div{
+    width: 100%;
+}
+.secondrow div{
+    width: 100%;
+}
+}
+
+@media(max-width: 938px){
+    .firstpage{
+        height: 85vh;
+        width: 50%;
+        /* background-size: cover; */
+    }
+    
+}
+@media(max-width: 655px){
+    .firstpage{
+        height: 100vh;
+        width: 100%;
+    }
+    .All{
+        display: block;
+        /* width: 100%; */
+    }
+    .A1{
+        width: 100%;
+        text-align: center;
+        margin-top: 30px;
+    }
+    .icons{
+        display: flex;
+        margin: auto;
+
+    }
+    .A2{
+        width: 100%;
+        text-align: center;
+        margin-top: 30px;
+    }
+    .A3{
+        width: 100%;
+        text-align: center;
+        margin-top: 30px;
+
+    }
+    .A4{
+        width: 100%;
+        text-align: center;
+        margin-top: 30px;
+    }
+    .A5{
+        width: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .downpart{
+        /* width: 99%; */
+        /* margin: auto; */
+    }
+}
+@media(max-width: 549px){
+    .firstpage{
+        height: 110vh;
+        width: 100%;
+    }
+}
+@media(max-width: 519px){
+    .firstpage{
+        height: 120vh;
+        width: 100%;
+    }
+    .courses{
+        width: 100%l;
+    }
+}
+@media(max-width: 469px){
+    .firstpage{
+        height: 140vh;
+        width: 100%;
+    }
+}
+@media(max-width: 363px){
+    .firstpage{
+        height: 180vh;
+        width: 100%;
+    }
+}
+@media(max-width: 937px){
+    .firstpage{
+        /* height: 180vh; */
+        width: 100%;
+        background-position: contain;
+    }
+}
+@media (max-width:1421px) {
+    .courses{
+        display: block;
+    }
+    .firstline{
+        flex-wrap: wrap;
+    }
+    
+}
